@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{font-family:Montserrat,sans-serif;background:#f5f8f7;color:#102a2b}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600}
+input,select,textarea{width:100%;border:1px solid #c5d5d2;border-radius:8px;padding:10px;background:#fff}
+.btn{display:inline-block;background:#0f3d3e;color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;cursor:pointer;transition:background .2s}.btn:hover{background:#d1495b}
+.card{background:#fff;border:1px solid #dce7e4;border-radius:14px;padding:16px}
